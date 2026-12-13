@@ -1,0 +1,6 @@
+{
+  "name": "CCTV 3D Studio & GLB Exporter",
+  "description": "Model 3D interaktif CCTV triple-lens dengan rotasi lensa 360 derajat, lampu infrared malam, deteksi gerakan ke ponsel, dan ekspor format GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
